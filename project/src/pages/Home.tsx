@@ -23,7 +23,7 @@ const Home = () => {
       category: "Creative Drawing",
       imageUrl: artStudioImg,
       color: "text-green-500",
-      path: "/games/drawing-challenge" // Kept your original path
+      path: "/games/art-info" // Kept your original path
     },
     {
       title: "Shape Hunter",
